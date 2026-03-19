@@ -1,0 +1,191 @@
+{
+  "rooms": [
+    {
+      "id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "name": "Test",
+      "created_at": "2026-03-18T20:24:01.013Z",
+      "closed_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "38617b16-1364-4bb5-bc8c-904a51fa47fa",
+      "name": "Room A",
+      "created_at": "2026-03-18T20:41:47.321Z",
+      "closed_at": "2026-03-18T20:41:47.369Z",
+      "deleted_at": null
+    },
+    {
+      "id": "4fdffe66-f867-42f8-9ae6-310e15f97aef",
+      "name": "Room B",
+      "created_at": "2026-03-18T20:41:47.389Z",
+      "closed_at": null,
+      "deleted_at": "2026-03-18T20:41:47.394Z"
+    },
+    {
+      "id": "d5de9864-fd89-496f-b0aa-b83443320232",
+      "name": "Demo Room",
+      "created_at": "2026-03-18T20:46:48.672Z",
+      "closed_at": "2026-03-18T20:46:48.698Z",
+      "deleted_at": null
+    },
+    {
+      "id": "477e8d16-6a2c-487b-afa5-ff8d068fc01c",
+      "name": "WS Demo",
+      "created_at": "2026-03-18T20:52:10.986Z",
+      "closed_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "d332f785-f4ea-4a1a-9d20-44bfe57ea0ea",
+      "name": "WS Leave Test",
+      "created_at": "2026-03-18T20:52:24.793Z",
+      "closed_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "17985e21-9211-41e8-b92d-d8eb3616506a",
+      "name": "WS Leave REST",
+      "created_at": "2026-03-18T20:52:42.459Z",
+      "closed_at": null,
+      "deleted_at": null
+    },
+    {
+      "id": "402bf414-c636-4189-8426-2b44b03ab562",
+      "name": "WS Close",
+      "created_at": "2026-03-18T20:52:54.114Z",
+      "closed_at": "2026-03-18T20:52:54.389Z",
+      "deleted_at": null
+    }
+  ],
+  "participants": [
+    {
+      "id": "4be24c26-4e2e-41b5-bf87-03a0eaa47d09",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:24:01.019Z",
+      "left_at": null
+    },
+    {
+      "id": "7714bc50-0ccf-4c22-809e-0aa0aa17ddff",
+      "room_id": "38617b16-1364-4bb5-bc8c-904a51fa47fa",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:41:47.357Z",
+      "left_at": null
+    },
+    {
+      "id": "08d31d3f-f167-4e79-826a-c5d2852434de",
+      "room_id": "d5de9864-fd89-496f-b0aa-b83443320232",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:46:48.680Z",
+      "left_at": "2026-03-18T20:46:48.694Z"
+    },
+    {
+      "id": "c0cc07ed-b81a-4f75-9762-a6cd40b8396f",
+      "room_id": "477e8d16-6a2c-487b-afa5-ff8d068fc01c",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:52:10.999Z",
+      "left_at": null
+    },
+    {
+      "id": "1c6b22a5-dcc5-4d7d-9f3f-d7580f29a40d",
+      "room_id": "d332f785-f4ea-4a1a-9d20-44bfe57ea0ea",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:52:24.804Z",
+      "left_at": null
+    },
+    {
+      "id": "1ac267aa-4412-4429-8f30-1d36c3bfdf28",
+      "room_id": "d332f785-f4ea-4a1a-9d20-44bfe57ea0ea",
+      "name": "Bob",
+      "joined_at": "2026-03-18T20:52:24.808Z",
+      "left_at": null
+    },
+    {
+      "id": "fb8bdbca-41b8-48b5-a60c-008a248a35be",
+      "room_id": "17985e21-9211-41e8-b92d-d8eb3616506a",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:52:42.468Z",
+      "left_at": "2026-03-18T20:52:42.795Z"
+    },
+    {
+      "id": "c5d5c52d-2efa-4467-8ab3-634a50eaa5e9",
+      "room_id": "17985e21-9211-41e8-b92d-d8eb3616506a",
+      "name": "Bob",
+      "joined_at": "2026-03-18T20:52:42.472Z",
+      "left_at": null
+    },
+    {
+      "id": "853fd858-347c-493c-8a69-610308ca72b8",
+      "room_id": "402bf414-c636-4189-8426-2b44b03ab562",
+      "name": "Alice",
+      "joined_at": "2026-03-18T20:52:54.123Z",
+      "left_at": null
+    },
+    {
+      "id": "78aa55a3-462d-4dfe-964e-36e12b41e936",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "name": "123",
+      "joined_at": "2026-03-19T12:29:45.889Z",
+      "left_at": "2026-03-19T12:30:14.806Z"
+    },
+    {
+      "id": "0e95310e-b838-4564-ac42-72f52d442bc9",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "name": "321",
+      "joined_at": "2026-03-19T12:29:49.257Z",
+      "left_at": null
+    },
+    {
+      "id": "5feb61aa-796e-4dbd-a15b-b27922e3de05",
+      "room_id": "477e8d16-6a2c-487b-afa5-ff8d068fc01c",
+      "name": "123",
+      "joined_at": "2026-03-19T12:31:13.342Z",
+      "left_at": null
+    }
+  ],
+  "messages": [
+    {
+      "id": "d89450d3-6f44-40dd-aacc-958d6eae60db",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "participant_id": "4be24c26-4e2e-41b5-bf87-03a0eaa47d09",
+      "text": "Hi",
+      "ts": "2026-03-18T20:24:01.021Z"
+    },
+    {
+      "id": "693196f9-75e5-4307-a5c6-bb2310f5748f",
+      "room_id": "38617b16-1364-4bb5-bc8c-904a51fa47fa",
+      "participant_id": "7714bc50-0ccf-4c22-809e-0aa0aa17ddff",
+      "text": "Hello",
+      "ts": "2026-03-18T20:41:47.361Z"
+    },
+    {
+      "id": "9c1812e2-6a0d-4a97-b388-c619d723b59e",
+      "room_id": "d5de9864-fd89-496f-b0aa-b83443320232",
+      "participant_id": "08d31d3f-f167-4e79-826a-c5d2852434de",
+      "text": "hi",
+      "ts": "2026-03-18T20:46:48.688Z"
+    },
+    {
+      "id": "4c0ccf16-31d0-4bb2-a914-08d96b05223d",
+      "room_id": "477e8d16-6a2c-487b-afa5-ff8d068fc01c",
+      "participant_id": "c0cc07ed-b81a-4f75-9762-a6cd40b8396f",
+      "text": "hello via HTTP",
+      "ts": "2026-03-18T20:52:11.214Z"
+    },
+    {
+      "id": "6a0d77f0-0fea-434d-878a-c1b40c3c5daa",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "participant_id": "78aa55a3-462d-4dfe-964e-36e12b41e936",
+      "text": "123",
+      "ts": "2026-03-19T12:30:05.327Z"
+    },
+    {
+      "id": "399af1da-358a-401b-b970-d0c48ce824c8",
+      "room_id": "3bd09b22-57aa-43c9-bc21-d84e0891ba41",
+      "participant_id": "0e95310e-b838-4564-ac42-72f52d442bc9",
+      "text": "312",
+      "ts": "2026-03-19T12:30:07.277Z"
+    }
+  ],
+  "rtc_sessions": []
+}
